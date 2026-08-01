@@ -1,0 +1,7 @@
+Q1 Answer:
+
+The accuracy increased as the hidden nodes increased from 1 to 5. After that, adding more hidden nodes did not improve the accuracy and slightly decreased it.
+
+Q2 Answer:
+
+More hidden nodes help the model learn better at first. However, after reaching an optimal number (5 hidden nodes), additional hidden nodes only increase the model complexity and do not improve the accuracy.
